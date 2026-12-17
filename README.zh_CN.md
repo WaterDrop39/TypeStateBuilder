@@ -170,3 +170,7 @@ target_link_libraries(my_app PRIVATE typestate_builder::typestate_builder)
 ## 从 CRTP Builder 迁移
 
 新代码使用 `typestate_builder.hpp`、命名空间 `typestate_builder` 和宏 `TYPESTATE_BUILDER_FIELD`。旧头文件、命名空间、宏和 CMake 目标仍然可用。如沿用旧包含路径，请同时复制新旧两个头文件。
+
+---
+
+本项目由 [WaterDrop39](https://github.com/WaterDrop39) 设计，代码由 ChatGPT 编写。

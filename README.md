@@ -170,3 +170,7 @@ For pull requests, read the [contribution guide](CONTRIBUTING.md) and [CLA](CLA.
 ## Migrating from CRTP Builder
 
 Use `typestate_builder.hpp`, namespace `typestate_builder` and `TYPESTATE_BUILDER_FIELD`. The old header, namespace, macro and CMake targets remain available for existing callers. Copy both headers if you use the old include path.
+
+---
+
+Designed by [WaterDrop39](https://github.com/WaterDrop39) and implemented by ChatGPT.
