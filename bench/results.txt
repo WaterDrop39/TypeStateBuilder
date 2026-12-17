@@ -1,0 +1,19 @@
+g++ (Debian 14.2.0-19) 14.2.0
+rounds 5 compile flags -std=c++20 -O2 -c
+source version all_classes typestate_builder_classes median_ms peak_RSS_MiB_median obj_bytes
+old flat     copies=0  setters=44  build=8  moves=52  result=204
+grouped  copies=0  setters=44  build=16  moves=60  result=204
+lvalue   copies=1  setters=44  build=8  moves=52  result=204
+inline flat     copies=0  setters=36  build=8  moves=44  result=204
+grouped  copies=0  setters=36  build=8  moves=44  result=204
+lvalue   copies=1  setters=35  build=8  moves=43  result=204
+stable flat     copies=0  setters=8  build=8  moves=16  result=204
+grouped  copies=0  setters=8  build=8  moves=16  result=204
+lvalue   copies=1  setters=7  build=8  moves=15  result=204
+movement.cpp old 1353 377 688.3 71.6 6272
+movement.cpp inline 563 149 339.0 39.8 4040
+movement.cpp stable 871 151 405.9 51.4 10176
+builder_tests.cpp old 3627 717 1519.8 153.7 2320
+builder_tests.cpp inline 1730 321 847.1 105.7 1168
+nested_tests.cpp old 3583 991 1174.7 147.1 2112
+nested_tests.cpp inline 1765 403 1026.5 102.3 1168
